@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: duel-arena
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: DUEL_SAVE_DIR
+        value: /tmp/save
